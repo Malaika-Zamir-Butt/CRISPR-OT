@@ -1,0 +1,11 @@
+__pycache__/
+.gradio/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+GC3D-app.zip
+gc3d/
+features/dnabert_target_embeddings.npy
+features/dnabert_guide_embeddings.npy
